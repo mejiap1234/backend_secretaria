@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: navidad-secretaria-api
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
